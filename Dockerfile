@@ -11,7 +11,7 @@ RUN \
     https://github.com/koreader/koreader/releases/download/${KOREADER_VERSION}/koreader-linux-${ARCH}-${KOREADER_VERSION}.tar.xz \
     && tar -xf koreader.tar.xz
 
-FROM ghcr.io/linuxserver/baseimage-selkies:debiantrixie@sha256:eb20152fcf002a3dcbe1af86277b42af9c03d6fad31d03666dac63ec793b4103
+FROM ghcr.io/linuxserver/baseimage-selkies:debiantrixie@sha256:bf37585b504a8491c0478ee7178cd7b6d10a690cc57208b99df8cd50c6ab7a0c
 ENV \
     HARDEN_DESKTOP=True \
     HARDEN_OPENBOX=True \
